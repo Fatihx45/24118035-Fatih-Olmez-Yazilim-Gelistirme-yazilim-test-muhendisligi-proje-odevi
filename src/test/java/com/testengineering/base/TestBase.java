@@ -128,8 +128,8 @@ public abstract class TestBase {
                     if ("POST".equalsIgnoreCase(method)) {
                         statusCode = 201;
                         responseBody = "{\n" +
-                                "    \"name\": \"Ahmet Yilmaz\",\n" +
-                                "    \"job\": \"Software Test Engineer\",\n" +
+                                "    \"name\": \"Fatih Ölmez\",\n" +
+                                "    \"job\": \"Yazılım Geliştirme\",\n" +
                                 "    \"id\": \"101\",\n" +
                                 "    \"createdAt\": \"2026-11-27T19:35:15.117Z\"\n" +
                                 "}";

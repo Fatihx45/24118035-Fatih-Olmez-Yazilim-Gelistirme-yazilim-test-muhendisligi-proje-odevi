@@ -81,8 +81,8 @@ public class UserRegressionTests extends TestBase {
                 // 2. Yanıt Süresi (Response Time) Kontrolü
                 .time(lessThan(MAX_RESPONSE_TIME_MS))
                 // 3. Response Body Alanlarının Kontrolleri
-                .body("name", equalTo("Ahmet Yilmaz"))
-                .body("job", equalTo("Software Test Engineer"))
+                .body("name", equalTo(newUserData.getName()))
+                .body("job", equalTo(newUserData.getJob()))
                 .body("id", notNullValue())
                 .body("createdAt", notNullValue());
     }
