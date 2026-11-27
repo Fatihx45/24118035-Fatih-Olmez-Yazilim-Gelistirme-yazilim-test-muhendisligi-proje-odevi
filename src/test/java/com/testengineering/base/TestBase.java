@@ -69,6 +69,7 @@ public abstract class TestBase {
         requestSpec = new RequestSpecBuilder()
                 .setContentType(ContentType.JSON)
                 .setAccept(ContentType.JSON)
+                .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64)")
                 .log(LogDetail.METHOD)
                 .log(LogDetail.URI)
                 .log(LogDetail.BODY)
@@ -99,6 +100,7 @@ public abstract class TestBase {
                     .build();
             HttpRequest request = HttpRequest.newBuilder()
                     .uri(URI.create("https://reqres.in/api/users/2"))
+                    .header("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64)")
                     .timeout(Duration.ofSeconds(3))
                     .GET()
                     .build();
