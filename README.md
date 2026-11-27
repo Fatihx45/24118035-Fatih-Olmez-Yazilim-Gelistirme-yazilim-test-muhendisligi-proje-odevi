@@ -60,8 +60,8 @@ Canlı ortamdaki REST servislerinin doğruluğunu, yanıt sürelerini ve veri b�
 * **Request Body:**
   ```json
   {
-    "name": "Ahmet Yılmaz",
-    "job": "Software Test Engineer"
+    "name": "Fatih Ölmez",
+    "job": "Yazılım Geliştirme"
   }
   ```
 * **Kontroller:**
